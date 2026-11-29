@@ -1,9 +1,10 @@
+# FunciAI 1.1.2
+
 [![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.20128566)
 [![License: MIT](https://shields.io)](https://opensource.org)
 [![Python](https://shields.io)](https://python.org)
 [![GitHub release](https://shields.io)](https://github.com)
 
-# FunciAI 1.1.2
 
 Tutor inteligente para el estudio de funciones reales de variable real (Cálculo I). Un motor
 simbólico-numérico basado en SymPy calcula y justifica once propiedades de la función. Un tutor
