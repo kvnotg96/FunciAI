@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use FunciAI, please cite it as below."
+title: "FunciAI: a neurosymbolic tutoring agent for the study of real functions"
+version: 1.1.2
+date-released: 2026-11-29
+license: MIT
+authors:
+  - family-names: "Ortega Chávez"
+    given-names: "Kevin Liroy"
+    affiliation: "Carrea de computación, Universidad Politécnica Estatal del Carchi (UPEC), Tulcán, Ecuador"
+repository-code: "https://github.com/kvnotg96/FuncIA"
+keywords:
+  - intelligent tutoring system
+  - calculus
+  - computer algebra
+  - SymPy
+  - neurosymbolic AI
+  - Bayesian knowledge tracing
+  - mathematics education
+abstract: >-
+  Open-source tutor for the study of real functions of a real variable (Calculus I).
+  A SymPy engine with numerical cross-checks decides every result and justifies eleven
+  properties step by step; a tutor with Bayesian knowledge tracing grades help in four
+  levels and marks answers written in classroom notation. Works offline.
