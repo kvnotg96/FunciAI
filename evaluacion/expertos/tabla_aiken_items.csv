@@ -1,0 +1,17 @@
+item,afirmacion,media,V,IC95_inf,IC95_sup,validado
+1,Resultados correctos,3.67,0.89,0.67,0.97,sí
+2,Pasos rigurosos,3.33,0.78,0.55,0.91,sí
+3,Notación habitual,3.67,0.89,0.67,0.97,sí
+4,Exacto vs. numérico,3.50,0.83,0.61,0.94,sí
+5,Pistas progresivas,3.33,0.78,0.55,0.91,sí
+6,Retroalimentación orientadora,3.83,0.94,0.74,0.99,sí
+7,Respuestas equivalentes,3.67,0.89,0.67,0.97,sí
+8,Ayuda adaptativa,4.00,1.00,0.82,1.00,sí
+9,Lenguaje claro,3.33,0.78,0.55,0.91,sí
+10,Gráfica útil,3.50,0.83,0.61,0.94,sí
+11,Contenidos del programa,3.33,0.78,0.55,0.91,sí
+12,Útil en clase y estudio autónomo,3.50,0.83,0.61,0.94,sí
+13,Lo usaría con estudiantes,3.83,0.94,0.74,0.99,sí
+14,Entrada sencilla,3.50,0.83,0.61,0.94,sí
+15,Tiempo de respuesta,3.33,0.78,0.55,0.91,sí
+16,Sin errores,3.83,0.94,0.74,0.99,sí

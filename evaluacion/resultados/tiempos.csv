@@ -1,0 +1,3 @@
+sistema,mediana_s,Q1_s,Q3_s,P90_s,max_s,funciones_<1s_%
+FunciAI,0.72,0.55,0.94,1.22,13.31,76.9
+SymPy directo,0.33,0.23,0.47,0.72,11.94,95.4

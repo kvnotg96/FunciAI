@@ -1,0 +1,45 @@
+ 1 x^3+3x                 FunciAI 7/7 ( 0.37s) SymPy 7/7 ( 0.17s)  fallos FunciAI: []
+ 2 x^4-4x^3               FunciAI 7/7 ( 0.96s) SymPy 7/7 ( 0.19s)  fallos FunciAI: []
+ 3 x^2-6x+5               FunciAI 7/7 ( 0.34s) SymPy 7/7 ( 0.16s)  fallos FunciAI: []
+ 4 (x+2)/(x-2)            FunciAI 7/7 ( 0.62s) SymPy 7/7 ( 0.33s)  fallos FunciAI: []
+ 5 x^2/(x^2+4)            FunciAI 7/7 ( 0.40s) SymPy 7/7 ( 0.19s)  fallos FunciAI: []
+ 6 (x^2-2x)/(x-1)^2       FunciAI 7/7 ( 0.64s) SymPy 7/7 ( 0.36s)  fallos FunciAI: []
+ 7 x^3/(x^2-1)            FunciAI 7/7 ( 1.74s) SymPy 6/7 ( 1.11s)  fallos FunciAI: []
+ 8 1/(x^3-x)              FunciAI 7/7 ( 1.33s) SymPy 6/7 ( 0.62s)  fallos FunciAI: []
+ 9 sqrt(9-x^2)            FunciAI 7/7 ( 0.60s) SymPy 7/7 ( 0.32s)  fallos FunciAI: []
+10 sqrt(x+4)-2            FunciAI 7/7 ( 0.49s) SymPy 7/7 ( 0.32s)  fallos FunciAI: []
+11 x sqrt(4-x^2)          FunciAI 7/7 ( 0.82s) SymPy 7/7 ( 0.51s)  fallos FunciAI: []
+12 x^(4/5)                FunciAI 7/7 ( 0.74s) SymPy 4/7 ( 0.18s)  fallos FunciAI: []
+Process Process-25:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/v2/evaluacion/evaluar_motor.py", line 124, in correr_funciai
+    m = MotorFunciones(leer_funcion(f))
+  File "/home/claude/v2/funciai_motor.py", line 251, in __init__
+    raise ValueError("Asigna valores a los parámetros antes del estudio.")
+ValueError: Asigna valores a los parámetros antes del estudio.
+13 e^(2x)-e^x             FunciAI 0/7 (60.06s) SymPy 2/7 ( 0.44s)  fallos FunciAI: ['dominio', 'imagen', 'ceros', 'paridad', 'extremos', 'asintotas', 'inversa']
+14 ln(x^2+1)              FunciAI 7/7 ( 0.47s) SymPy 7/7 ( 0.24s)  fallos FunciAI: []
+15 x e^x                  FunciAI 7/7 ( 0.42s) SymPy 6/7 ( 0.21s)  fallos FunciAI: []
+16 ln(4-x^2)              FunciAI 7/7 ( 0.93s) SymPy 7/7 ( 0.74s)  fallos FunciAI: []
+17 2^x                    FunciAI 5/7 ( 0.34s) SymPy 5/7 ( 0.17s)  fallos FunciAI: ['imagen', 'asintotas']
+18 ln(x)^2                FunciAI 7/7 ( 0.42s) SymPy 7/7 ( 0.26s)  fallos FunciAI: []
+19 cos(x)                 FunciAI 7/7 ( 0.40s) SymPy 7/7 ( 0.16s)  fallos FunciAI: []
+20 sin(2x)                FunciAI 7/7 ( 0.45s) SymPy 7/7 ( 0.21s)  fallos FunciAI: []
+21 3sin(x)+4cos(x)        FunciAI 7/7 ( 1.12s) SymPy 7/7 ( 0.77s)  fallos FunciAI: []
+22 atan(1/x)              FunciAI 7/7 ( 0.66s) SymPy 7/7 ( 0.29s)  fallos FunciAI: []
+23 asin(x/2)              FunciAI 7/7 ( 0.65s) SymPy 7/7 ( 0.41s)  fallos FunciAI: []
+24 |x+2|-|x-2|            FunciAI 4/6 ( 1.25s) SymPy 4/6 ( 0.53s)  fallos FunciAI: ['imagen', 'inversa']
+25 |x|-x^2                FunciAI 7/7 ( 0.83s) SymPy 6/7 ( 0.35s)  fallos FunciAI: []
+/home/claude/v2/evaluacion/evaluar_motor.py:272: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot([d], positions=[i], vert=False, widths=0.5, showfliers=False,
+/home/claude/v2/evaluacion/evaluar_motor.py:272: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot([d], positions=[i], vert=False, widths=0.5, showfliers=False,
+
+Global FunciAI 163/174, SymPy directo 158/174
+Resultados en /home/claude/v2/evaluacion/resultados_prueba

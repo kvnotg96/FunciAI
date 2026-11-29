@@ -1,0 +1,26 @@
+n,categoria,funcion,t_funciai_s,t_sympy_s,aciertos_funciai,contrastes,aciertos_sympy,contrastes_sympy,fallos_funciai,fallos_sympy
+1,Polinómica,x^3+3x,0.597,0.236,7,7,7,7,,
+2,Polinómica,x^4-4x^3,1.158,0.242,7,7,7,7,,
+3,Polinómica,x^2-6x+5,0.482,0.258,7,7,7,7,,
+4,Racional,(x+2)/(x-2),0.672,0.406,7,7,7,7,,
+5,Racional,x^2/(x^2+4),0.633,0.314,7,7,7,7,,
+6,Racional,(x^2-2x)/(x-1)^2,0.985,0.456,7,7,7,7,,
+7,Racional,x^3/(x^2-1),2.514,1.649,7,7,6,7,,inversa
+8,Racional,1/(x^3-x),1.915,0.827,7,7,6,7,,inversa
+9,Radical,sqrt(9-x^2),0.792,0.433,7,7,7,7,,
+10,Radical,sqrt(x+4)-2,0.587,0.390,7,7,7,7,,
+11,Radical,x sqrt(4-x^2),1.058,0.706,7,7,7,7,,
+12,Radical,x^(4/5),0.993,0.247,7,7,4,7,,imagen; paridad; extremos
+13,Exponencial y logarítmica,e^(2x)-e^x,0.789,0.438,7,7,7,7,,
+14,Exponencial y logarítmica,ln(x^2+1),0.720,0.333,7,7,7,7,,
+15,Exponencial y logarítmica,x e^x,0.587,0.366,7,7,6,7,,inversa
+16,Exponencial y logarítmica,ln(4-x^2),1.209,0.821,7,7,7,7,,
+17,Exponencial y logarítmica,2^x,0.429,0.264,7,7,5,7,,imagen; asintotas
+18,Exponencial y logarítmica,ln(x)^2,0.518,0.351,7,7,7,7,,
+19,Trigonométrica e inversa,cos(x),0.413,0.199,7,7,7,7,,
+20,Trigonométrica e inversa,sin(2x),0.515,0.234,7,7,7,7,,
+21,Trigonométrica e inversa,3sin(x)+4cos(x),1.407,1.023,7,7,7,7,,
+22,Trigonométrica e inversa,atan(1/x),0.793,0.345,7,7,7,7,,
+23,Trigonométrica e inversa,asin(x/2),0.703,0.546,7,7,7,7,,
+24,Valor absoluto,|x+2|-|x-2|,1.691,0.662,6,6,4,6,,imagen; inversa
+25,Valor absoluto,|x|-x^2,0.974,0.379,7,7,6,7,,extremos

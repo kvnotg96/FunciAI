@@ -1,0 +1,32 @@
+{
+ "secuencias": 2000,
+ "oportunidades": 12,
+ "respuestas": 24000,
+ "semilla": 2026,
+ "AUC": 0.771,
+ "RMSE": 0.387,
+ "ECE": 0.009,
+ "exactitud_estado_por_oportunidad": [
+  0.824,
+  0.65,
+  0.714,
+  0.794,
+  0.841,
+  0.884,
+  0.917,
+  0.934,
+  0.958,
+  0.966,
+  0.975,
+  0.975
+ ],
+ "exactitud_estado_media": 0.869,
+ "secuencias_que_alcanzan_0.95_%": 96.5,
+ "oportunidades_hasta_0.95_mediana": 5.0,
+ "parametros_FunciAI": {
+  "L0": 0.2,
+  "T": 0.3,
+  "S": 0.1,
+  "G": 0.25
+ }
+}
