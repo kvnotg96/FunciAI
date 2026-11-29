@@ -6,6 +6,13 @@
 [![GitHub release](https://shields.io)](https://github.com)
 
 
+![License](https://img.shields.io/badge/License-MIT-blue)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![Estado](https://img.shields.io/badge/estado-investigación%20científica-green)
+![Versión](https://img.shields.io/badge/versión-v1.0.0-orange)
+[![Repositorio](https://img.shields.io/badge/repositorio-GitHub-black)](https://github.com/kvnotg96/NLPUpec)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20128567.svg)](https://doi.org/10.5281/zenodo.20128567)
+
 Tutor inteligente para el estudio de funciones reales de variable real (Cálculo I). Un motor
 simbólico-numérico basado en SymPy calcula y justifica once propiedades de la función. Un tutor
 con modelo del estudiante (Bayesian Knowledge Tracing) gradúa la ayuda en cuatro niveles (H1–H4)
